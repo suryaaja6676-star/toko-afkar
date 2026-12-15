@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Barang - Toko Afkar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand"><div class="brand">
+    <img src="logo-afkar.png" alt="Logo Toko Afkar">
+    <h2>TOKO AFKAR</h2>
+    <p>Sistem Manajemen Toko</p>
+</div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="#">▣ Scan Barang</a>
+            <a href="kasir.html">▤ Kasir</a>
+            <a href="barang.html" class="active">▧ Data Barang</a>
+            <a href="#">▥ Stok Barang</a>
+            <a href="#">＋ Pembelian</a>
+            <a href="#">▤ Buku Utang</a>
+            <a href="#">▣ Pembukuan</a>
+            <a href="laporan-keuntungan.html">▤ Laporan Keuntungan</a>
+        </nav>
+
+        <div class="sidebar-footer">Toko Afkar © 2026</div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Data Barang</h2>
+                <p>Kelola semua barang dagangan Toko Afkar</p>
+            </div>
+        </header>
+
+        <section class="content-section">
+            <h3>Tambah Barang Baru</h3>
+
+            <form id="form-barang">
+
+                <label>Nama Barang</label>
+                <input type="text" id="nama" placeholder="Contoh: Sampo Saset" required>
+
+                <label>Kategori</label>
+                <input type="text" id="kategori" placeholder="Contoh: Perlengkapan Mandi">
+
+                <label>Satuan Dasar</label>
+                <input type="text" id="satuan" placeholder="Contoh: saset, gram, pcs" required>
+
+                <label>Kode Barcode</label>
+<input
+    type="text"
+    id="barcode"
+    placeholder="Masukkan atau scan kode barcode"
+>
+                <label>Harga Modal per Satuan Dasar (Rp)</label>
+                <input type="number" id="modal" min="0" required>
+
+                <label>Harga Jual Satuan (Rp)</label>
+                <input type="number" id="jual" min="0" required>
+                
+                <label>Aturan Harga Paket</label>
+
+<div id="daftar-paket">
+</div>
+
+<button type="button" onclick="tambahPaket()">
+    + Tambah Harga Paket
+</button>
+
+                <label>Stok Awal</label>
+                <input type="number" id="stok" min="0" step="0.001" required>
+                <label>Minimum Stok</label>
+<input type="number" id="minimum-stok" min="0" step="0.001" value="5" required>
+
+                <button type="submit">Simpan Barang</button>
+
+            </form>
+        </section>
+
+        <section class="content-section">
+            <h3>Daftar Barang</h3>
+            <input
+    type="text"
+    id="cari-barang"
+    placeholder="Cari nama barang..."
+>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Barang</th>
+                            <th>Barcode</th>
+                            <th>Satuan</th>
+                            <th>Harga Modal</th>
+                            <th>Harga Jual</th>
+                            <th>Stok</th>
+                            <th>Status Stok</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabel-barang">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="barang.js"></script>
+</body>
+</html>

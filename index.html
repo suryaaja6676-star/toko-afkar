@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Afkar - Manajemen Toko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand"><div class="brand">
+    <img src="logo-afkar.png" alt="Logo Toko Afkar">
+    <h2>TOKO AFKAR</h2>
+    <p>Sistem Manajemen Toko</p>
+</div>
+
+        <nav>
+            <a href="#" class="active">▦ Dashboard</a>
+            <a href="#">▣ Scan Barang</a>
+            <a href="kasir.html">▤ Kasir</a>
+            <a href="barang.html">▧ Data Barang</a>
+            <a href="#">▥ Stok Barang</a>
+            <a href="#">＋ Pembelian</a>
+            <a href="#">▤ Buku Utang</a>
+            <a href="#">▣ Pembukuan</a>
+            <a href="laporan-keuntungan.html">▤ Laporan Keuntungan</a>
+            <a href="riwayat.html">▤ Riwayat Transaksi</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Toko Afkar © 2026
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+    <div class="logo-toko">
+        <img src="logo-afkar.png" alt="Logo Toko Afkar">
+        <div>
+            <h2>TOKO AFKAR</h2>
+            <p>Sistem Manajemen Toko</p>
+        </div>
+    </div>
+    <div class="admin-info">Administrator</div>
+</header>
+
+        <section class="welcome">
+            <h2>Selamat Datang di Toko Afkar</h2>
+            <p>Kelola penjualan, stok barang, dan keuangan toko dengan mudah.</p>
+        </section>
+
+        <section class="summary">
+           <div class="summary-card">
+    <p>Total Penjualan Hari Ini</p>
+    <h3 id="penjualan-hari-ini">Rp0</h3>
+    <span>Total omzet hari ini</span>
+</div>
+
+           <div class="summary-card">
+    <p>Keuntungan Hari Ini</p>
+    <h3 id="keuntungan-hari-ini">Rp0</h3>
+    <span>Laba sementara</span>
+</div>
+
+
+
+            <div class="summary-card">
+                <p>Total Stok Barang</p>
+                <h3 id="total-stok-barang">0</h3>
+                <span>Jenis barang</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Utang Pelanggan</p>
+                <h3>Rp0</h3>
+                <span>Belum dibayar</span>
+            </div>
+        </section>
+
+                <section class="content-section">
+            <h3>⚠️ Peringatan Stok Menipis</h3>
+            <div id="peringatan-stok">
+                Memeriksa stok barang...
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3>Menu Utama</h3>
+
+            <div class="menu-grid">
+                <div class="menu-item">▣<p>Scan Barang</p></div>
+                <a href="kasir.html" class="menu-item">
+    ▤
+    <p>Kasir</p>
+</a>
+                <a href="barang.html" class="menu-item">
+    ▧
+    <p>Data Barang</p>
+</a>
+                <a href="stok.html" class="menu-item">
+    ▥
+    <p>Stok Barang</p>
+</a>
+                <div class="menu-item">＋<p>Pembelian</p></div>
+                <div class="menu-item">▤<p>Buku Utang</p></div>
+                <a href="pembukuan.html" class="menu-item">
+    ▣
+    <p>Pembukuan</p>
+</a>
+                <a href="laporan-keuntungan.html" class="menu-item">
+    ▤
+    <p>Laporan</p>
+</a>
+                <a href="riwayat.html" class="menu-item">
+    ▤
+    <p>Riwayat Transaksi</p>
+</a>
+            </div>
+        </section>
+
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Barang - Toko Afkar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <img src="logo-afkar.png" alt="Logo Toko Afkar">
+            <h2>TOKO AFKAR</h2>
+            <p>Sistem Manajemen Toko</p>
+        </div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="#">▣ Scan Barang</a>
+            <a href="kasir.html">▤ Kasir</a>
+            <a href="barang.html">▧ Data Barang</a>
+            <a href="stok.html" class="active">▥ Stok Barang</a>
+            <a href="#">＋ Pembelian</a>
+            <a href="#">▤ Buku Utang</a>
+            <a href="#">▣ Pembukuan</a>
+            <a href="laporan-keuntungan.html">▤ Laporan Keuntungan</a>
+            <a href="riwayat.html">▤ Riwayat Transaksi</a>
+        </nav>
+
+        <div class="sidebar-footer">Toko Afkar © 2026</div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Manajemen Stok Barang</h2>
+            <div class="admin-info">Administrator</div>
+        </header>
+
+        <section class="content-section">
+    <h3>Tambah Stok Masuk / Keluar</h3>
+
+    <form id="form-stok">
+
+        <label>Pilih Barang</label>
+        <select id="pilih-barang" required>
+            <option value="">Pilih Barang</option>
+        </select>
+
+        <label>Jenis Perubahan</label>
+        <select id="jenis-stok" required>
+            <option value="">Pilih Jenis</option>
+            <option value="masuk">Stok Masuk</option>
+            <option value="keluar">Stok Keluar</option>
+        </select>
+
+        <label>Jumlah</label>
+        <input type="number" id="jumlah-stok" min="0.001" step="0.001" required>
+
+        <label>Keterangan</label>
+        <input type="text" id="keterangan-stok" placeholder="Contoh: Belanja dari pemasok">
+
+        <button type="submit">Simpan Perubahan Stok</button>
+
+    </form>
+</section>
+
+        <section class="content-section">
+            <h3>Informasi Stok</h3>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Barang</th>
+                            <th>Satuan</th>
+                            <th>Stok Saat Ini</th>
+                            <th>Minimum Stok</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabel-stok"></tbody>
+                </table>
+            </div>
+        </section>
+<section class="content-section">
+    <h3>Riwayat Perubahan Stok</h3>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Tanggal</th>
+                    <th>Nama Barang</th>
+                    <th>Jenis</th>
+                    <th>Jumlah</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody id="tabel-riwayat-stok"></tbody>
+        </table>
+    </div>
+</section>
+
+    </main>
+
+</div>
+<script src="stok.js"></script>
+
+</body>
+</html>

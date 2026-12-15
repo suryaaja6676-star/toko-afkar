@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasir - Toko Afkar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand"><div class="brand">
+    <img src="logo-afkar.png" alt="Logo Toko Afkar">
+    <h2>TOKO AFKAR</h2>
+    <p>Sistem Manajemen Toko</p>
+</div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="#">▣ Scan Barang</a>
+            <a href="kasir.html" class="active">▤ Kasir</a>
+            <a href="barang.html">▧ Data Barang</a>
+            <a href="stok.html">▥ Stok Barang</a>
+            <a href="#">＋ Pembelian</a>
+            <a href="#">▤ Buku Utang</a>
+            <a href="#">▣ Pembukuan</a>
+            <a href="laporan-keuntungan.html">▤ Laporan Keuntungan</a>
+        </nav>
+
+        <div class="sidebar-footer">Toko Afkar © 2026</div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Kasir</h2>
+                <p>Halaman transaksi penjualan Toko Afkar</p>
+            </div>
+        </header>
+
+        <section class="content-section">
+            <h3>Transaksi Penjualan</h3>
+            <label>Pilih Barang</label>
+
+<select id="pilih-barang">
+    <option value="">-- Pilih Barang --</option>
+</select>
+<button type="button" onclick="mulaiScan()">
+    📷 Scan Barcode
+</button>
+
+<div id="area-scan" style="width: 100%; max-width: 400px; margin-top: 15px;"></div>
+
+<button type="button" onclick="hentikanScan()">
+    Tutup Kamera
+</button>
+<label>Jumlah Barang</label>
+
+<input
+    type="number"
+    id="jumlah-barang"
+    min="1"
+    placeholder="Masukkan jumlah"
+>
+
+<button type="button" onclick="tambahKeKeranjang()">
+    Tambahkan ke Keranjang
+</button>
+
+            <p>Keranjang Belanja</p>
+
+            <div id="keranjang">
+                Belum ada barang dipilih.
+            </div>
+
+            <h3>
+    Total Belanja:
+    <span id="total-belanja">Rp0</span>
+</h3>
+<hr>
+
+<h3>Pembayaran</h3>
+
+<label>Metode Pembayaran</label>
+
+<select id="metode-pembayaran">
+    <option value="Tunai">Tunai</option>
+    <option value="Transfer">Transfer</option>
+</select>
+
+<label>Uang Dibayar</label>
+
+<input
+    type="number"
+    id="uang-dibayar"
+    placeholder="Masukkan jumlah uang"
+>
+
+<h3>
+    Kembalian:
+    <span id="uang-kembalian">Rp0</span>
+</h3>
+<button type="button" onclick="simpanTransaksi()">
+    Simpan Transaksi
+</button>
+        </section>
+
+    </main>
+
+</div>
+<script src="https://unpkg.com/html5-qrcode"></script>
+<script src="kasir.js"></script>
+<script src="scanner.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Transaksi - Toko Afkar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+    <img src="logo-afkar.png" alt="Logo Toko Afkar">
+    <h2>TOKO AFKAR</h2>
+    <p>Sistem Manajemen Toko</p>
+</div>
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="#">▣ Scan Barang</a>
+            <a href="kasir.html">▤ Kasir</a>
+            <a href="barang.html">▧ Data Barang</a>
+            <a href="#">▥ Stok Barang</a>
+            <a href="#">＋ Pembelian</a>
+            <a href="#">▤ Buku Utang</a>
+            <a href="#">▣ Pembukuan</a>
+            <a href="laporan-keuntungan.html">▤ Laporan Keuntungan</a>
+            <a href="riwayat.html" class="active">▤ Riwayat Transaksi</a>
+        </nav>
+
+        <div class="sidebar-footer">Toko Afkar © 2026</div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Riwayat Transaksi</h2>
+                <p>Catatan seluruh penjualan Toko Afkar</p>
+            </div>
+        </header>
+
+        <section class="content-section">
+            <h3>Daftar Transaksi Penjualan</h3>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Tanggal</th>
+                            <th>Jumlah Barang</th>
+                            <th>Total Belanja</th>
+                            <th>Metode</th>
+                            <th>Uang Dibayar</th>
+                            <th>Kembalian</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabel-riwayat"></tbody>
+                </table>
+            </div>
+        </section>
+        <section class="content-section" id="detail-transaksi" style="display: none;">
+    <h3>Detail Transaksi</h3>
+
+    <div id="isi-detail-transaksi"></div>
+
+    <label>Ukuran Kertas:</label>
+
+<select id="ukuran-kertas">
+    <option value="58mm">Thermal 58 mm</option>
+    <option value="80mm">Thermal 80 mm</option>
+    <option value="A5">Kertas A5</option>
+    <option value="A4">Kertas A4</option>
+</select>
+
+<button onclick="cetakStruk()">Cetak Struk</button>
+    <button onclick="tutupDetail()">Tutup</button>
+</section>
+
+    </main>
+</div>
+
+<script src="riwayat.js"></script>
+
+</body>
+</html>

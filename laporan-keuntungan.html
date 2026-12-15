@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Keuntungan - Toko Afkar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-laporan">
+
+<div class="app-container">
+    <aside class="sidebar">
+        <div class="brand">
+            <img src="logo-afkar.png" alt="Logo Toko Afkar">
+            <h2>TOKO AFKAR</h2>
+            <p>Sistem Manajemen Toko</p>
+        </div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="kasir.html">▤ Kasir</a>
+            <a href="barang.html">▧ Data Barang</a>
+            <a href="stok.html">▥ Stok Barang</a>
+            <a href="riwayat.html">▤ Riwayat Transaksi</a>
+            <a href="laporan-keuntungan.html" class="active">▤ Laporan Keuntungan</a>
+        </nav>
+
+        <div class="sidebar-footer">Toko Afkar © 2026</div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <h2>Laporan Keuntungan</h2>
+            <div class="admin-info">Administrator</div>
+        </header>
+
+        <section class="welcome">
+            <h2>Laporan Keuntungan Toko</h2>
+            <p>Pantau omzet, modal, dan keuntungan penjualan.</p>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <p>Total Omzet</p>
+                <h3 id="total-omzet">Rp0</h3>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Modal</p>
+                <h3 id="total-modal">Rp0</h3>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Keuntungan</p>
+                <h3 id="total-keuntungan">Rp0</h3>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3>Filter Laporan</h3>
+
+            <label>Pilih Periode</label>
+            <select id="periode">
+                <option value="hari">Hari Ini</option>
+                <option value="bulan">Bulan Ini</option>
+                <option value="semua">Semua Transaksi</option>
+            </select>
+
+            <button type="button" onclick="tampilkanLaporan()">
+    Tampilkan Laporan
+</button>
+
+<button type="button" onclick="window.print()">
+    Cetak Laporan
+</button>
+        </section>
+
+       <section class="content-section">
+    <h3>Rincian Keuntungan</h3>
+
+    <div style="overflow-x: auto;">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Tanggal</th>
+                    <th>Omzet</th>
+                    <th>Modal</th>
+                    <th>Keuntungan</th>
+                </tr>
+            </thead>
+            <tbody id="tabel-rincian-laporan">
+            </tbody>
+        </table>
+    </div>
+</section>
+    </main>
+</div>
+
+<script src="laporan-keuntungan.js"></script>
+</body>
+</html>

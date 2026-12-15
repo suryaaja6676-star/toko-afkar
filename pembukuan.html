@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembukuan - Toko Afkar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <aside class="sidebar">
+        <div class="brand">
+            <img src="logo-afkar.png" alt="Logo Toko Afkar">
+            <h2>TOKO AFKAR</h2>
+            <p>Sistem Manajemen Toko</p>
+        </div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="kasir.html">▤ Kasir</a>
+            <a href="barang.html">▧ Data Barang</a>
+            <a href="stok.html">▥ Stok Barang</a>
+            <a href="riwayat.html">▤ Riwayat Transaksi</a>
+            <a href="laporan-keuntungan.html">▤ Laporan Keuntungan</a>
+            <a href="pembukuan.html" class="active">▤ Pembukuan</a>
+        </nav>
+
+        <div class="sidebar-footer">Toko Afkar © 2026</div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <h2>Pembukuan Toko</h2>
+            <div class="admin-info">Administrator</div>
+        </header>
+
+        <section class="welcome">
+            <h2>Pembukuan Toko Afkar</h2>
+            <p>Catat dan pantau pemasukan serta pengeluaran toko.</p>
+        </section>
+<section class="content-section">
+    <h3>Modal Awal Toko</h3>
+
+    <label>Masukkan Modal Awal (Rp)</label>
+    <input type="number" id="modal-awal" min="0"
+        placeholder="Contoh: 5000000">
+
+    <button type="button" onclick="simpanModalAwal()">
+        Simpan Modal Awal
+    </button>
+
+    <p id="tampil-modal-awal">Modal awal: Rp0</p>
+</section>
+        <section class="summary">
+            <div class="summary-card">
+                <p>Total Pemasukan</p>
+                <h3 id="total-pemasukan">Rp0</h3>
+            </div>
+            <div class="summary-card">
+                <p>Total Pengeluaran</p>
+                <h3 id="total-pengeluaran">Rp0</h3>
+            </div>
+            <div class="summary-card">
+                <p>Saldo Kas</p>
+                <h3 id="saldo-kas">Rp0</h3>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3>Tambah Catatan Keuangan</h3>
+
+            <label>Jenis Transaksi</label>
+            <select id="jenis-transaksi">
+                <option value="pemasukan">Pemasukan</option>
+                <option value="pengeluaran">Pengeluaran</option>
+            </select>
+
+            <label>Keterangan</label>
+            <input type="text" id="keterangan" placeholder="Contoh: Penjualan atau beli barang">
+
+            <label>Jumlah Uang (Rp)</label>
+            <input type="number" id="jumlah" min="1" placeholder="Masukkan jumlah uang">
+
+            <button type="button" onclick="simpanPembukuan()">Simpan Catatan</button>
+        </section>
+
+        <section class="content-section">
+            <h3>Riwayat Pembukuan</h3>
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Tanggal</th>
+                            <th>Jenis</th>
+                            <th>Keterangan</th>
+                            <th>Jumlah</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabel-pembukuan"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="pembukuan.js"></script>
+</body>
+</html>
